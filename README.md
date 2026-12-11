@@ -1,63 +1,61 @@
-Dear Diary - Readme
+## Sobre o Projeto
 
-Este projeto consiste num sistema de bem-estar e produtividade desenvolvido em Flutter. Ele foi criado para transformar a rotina em um momento de leveza e acolhimento.
+O **Dear Diary** é um aplicativo de organização pessoal e bem-estar desenvolvido em Flutter. Reúne diário pessoal, lista de tarefas e um mascote virtual, incentivando o autocuidado e a produtividade de forma interativa.
 
-O sistema une três diferentes funcionalidades:
+Por meio de um sistema de pontos, o usuário ganha peixes ao concluir tarefas e pode utilizá-los para comprar acessórios e personalizar seu mascote.
 
-    Mascote 2D: Pet personalizável. Use a loja para comprar acessórios exclusivos com suas economias de peixes.
+O aplicativo também conta com uma tela inicial que exibe mensagens obtidas por meio da integração com uma API de frases. No diário, utiliza o recurso nativo de reconhecimento de voz do celular para transcrever a fala em texto, facilitando o registro de pensamentos.
 
-    Diário: Um espaço seguro para registrar suas memórias, humores e reflexões diárias.
-    
-    Lista de Tarefas Gamificada: Transforme suas obrigações em missões. Ao concluir suas tarefas do mundo real, você ganha peixes para cuidar do seu amigo virtual.
+## Funcionalidades
 
+- **Diário Pessoal:** registro de memórias, pensamentos e humores, com recurso de transcrição de voz em texto.
+- **Lista de Tarefas:** organização de atividades diárias com recompensas por conclusão.
+- **Mascote Virtual 2D:** companheiro personalizável com acessórios disponíveis na loja.
+- **Sistema de Pontos:** acumule peixes ao cumprir tarefas e utilize-os para adquirir itens.
+- **Tela Inicial:** exibição de mensagens obtidas por meio de uma API de frases.
 
+## Tecnologias Utilizadas
 
-Tecnologias Utilizadas
+- **Linguagem:** Dart (v3.0.0+)
+- **Framework:** Flutter (v3.10.0+)
+- **Banco de Dados:** SQLite (armazenamento local das informações do aplicativo).
+- **Gerenciamento de Estado:** Provider (biblioteca para conectar a lógica do AppViewModel à interface).
 
-    Linguagem: Dart (v3.0.0+)
+## Pré-requisitos do Sistema
 
-    Framework: Flutter (v3.10.0+)
-
-    Gerenciamento de Estado: Provider (biblioteca para conectar a lógica do AppViewModel à interface)
-
-   
-Pré-requisitos do Sistema
 Antes de tentar abrir o projeto, seu computador precisa ter:
 
-    Flutter SDK: Instalado e configurado no PATH do sistema.
+- Flutter SDK: instalado e configurado no PATH do sistema.
+- Android Studio.
 
-    Android Studio.
+## Configuração e Instalação
 
-  
+1. Extraia a pasta .zip do projeto.
 
-Configuração e Instalação
-    1. Extraia a pasta .zip do projeto
+### 2. Instalar Dependências
 
-    2. Instalar Dependências
-    Dentro da pasta raiz do projeto, execute o comando para baixar a biblioteca Provider e outras dependências listadas no pubspec.yaml:
+Dentro da pasta raiz do projeto, execute o comando para baixar a biblioteca Provider e outras dependências listadas no pubspec.yaml:
 
-    Bash
-    flutter pub get
+```bash
+flutter pub get
+```
 
+## Como Rodar no Emulador (Android Studio)
 
-    Como Rodar no Emulador (Android Studio)
-    Abrir o Android Studio: Vá em File > Open e selecione a pasta raiz do projeto Flutter.
+**Abrir o Android Studio:** Vá em File > Open e selecione a pasta raiz do projeto Flutter.
 
-    Criar Emulador (AVD):
+**Criar Emulador (AVD):**
 
-    Clique no ícone Device Manager (lado direito superior).
+- Clique no ícone Device Manager (lado direito superior).
+- Clique em Create Device.
+- Escolha um dispositivo (ex: Pixel 7).
 
-    Clique em Create Device.
+**Rodar o App:**
 
-    Escolha um dispositivo (ex: Pixel 7).
+Com o emulador ligado, no terminal do VS Code ou do Android Studio, digite:
 
+```bash
+flutter run
+```
 
-    Rodar o App:
-
-    Com o emulador ligado, no terminal do VS Code ou do Android Studio, digite:
-
-    Bash
-    flutter run
-    Ou pressione F5 se estiver usando o VS Code com a extensão do Flutter instalada.
-
-
+Ou pressione F5 se estiver usando o VS Code com a extensão do Flutter instalada.
